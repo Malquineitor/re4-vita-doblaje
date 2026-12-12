@@ -4,11 +4,11 @@ Herramienta portable de Windows para aplicar el doblaje de la campaña principal
 
 ## Descarga
 
-[Descargar el instalador portable para Windows x64](https://github.com/Malquineitor/re4-vita-doblaje/releases/latest). Necesitas tener el port 1.0.2 instalado y conseguir el paquete compatible `RE4-Vita-Doblaje.zip`. La distribución pública del paquete de voces está pendiente.
+[Descargar el instalador portable y el ZIP de voces](https://github.com/Malquineitor/re4-vita-doblaje/releases/latest). Necesitas tener el port 1.0.2 instalado y conseguir el paquete compatible `RE4-Vita-Doblaje.zip`. Elige el portable x64, x86 o ARM64 según el tipo de sistema de Windows. El paquete de voces sirve para las tres variantes.
 
 ## Instalación
 
-1. Extrae el ZIP del instalador y abre `RE4-Vita-Doblaje.exe` en Windows x64. El programa se ejecuta directamente, sin asistente de instalación.
+1. Extrae el ZIP del instalador y abre `RE4-Vita-Doblaje.exe` en Windows. El programa se ejecuta directamente, sin asistente de instalación.
 2. Cierra el juego en la consola. Abre VitaShell, selecciona el modo USB y conecta el almacenamiento donde está instalado el port. Puedes elegir la unidad o la carpeta del juego con **Elegir carpeta**.
 3. Carga `RE4-Vita-Doblaje.zip`, el paquete de voces. Pulsa **Instalar** y espera a que termine la verificación. El programa guarda un respaldo en el PC antes de modificar la Vita.
 4. Expulsa la unidad desde Windows. Abre el juego con el idioma **Español**. Comprueba que puedas saltar la introducción, entrar a la primera casa y escuchar a Leon en castellano.
@@ -21,14 +21,20 @@ Para volver al estado anterior, conecta la misma Vita, selecciona **Restaurar** 
 - El paquete de voces recoge 229 pistas de eventos y radio, voces de salas y personajes y cinco videos. El port, las imágenes de disco y el doblaje son materiales externos al código de este repositorio. El instalador de Windows requiere el paquete de voces compatible.
 - La corrección del cierre consiste en escribir las voces de salas y personajes en `data.pak` con el índice actualizado. Así el port utiliza su carga nativa durante la transición después de la introducción.
 
+## Compatibilidad con Windows
+
+Los portables incluyen .NET 10 y están compilados para x64, x86 y ARM64. Microsoft admite versiones vigentes de Windows 11 y determinadas ediciones LTSC o Enterprise de Windows 10. El historial de pruebas está en la pestaña **Actions**. [Windows compatibles con .NET 10](https://learn.microsoft.com/en-us/dotnet/core/install/windows#supported-versions).
+
+Los ejecutables se distribuyen sin firma digital. SmartScreen puede advertir sobre una descarga nueva y Smart App Control o una política de empresa puede bloquearla. Las sumas SHA-256 de la página de descarga permiten comprobar la integridad de los archivos. [SmartScreen y la reputación de aplicaciones](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+
 ## Compilar
 
-Instala el SDK de .NET 10 en Windows y ejecuta `powershell -ExecutionPolicy Bypass -File .\compilar.ps1` desde la raíz. El resultado es un ejecutable portable x64 en `artifacts/portable`.
+Instala el SDK de .NET 10 en Windows y ejecuta `powershell -ExecutionPolicy Bypass -File .\compilar.ps1` desde la raíz. El resultado es un ejecutable portable x64 en `artifacts/portable`. Usa `-Arquitectura x86` o `-Arquitectura arm64` para las otras variantes.
 
 ## Créditos
 
 - **Capcom**, juego original.
 - **Catchuru Preto**, port de PS Vita. [Repositorio activo del autor](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT).
-- **EstudioCases y su equipo**, doblaje al castellano para GameCube. [Página oficial del doblaje](https://www.estudiocases.com/post/resident-evil-4-gamecube-wii-doblaje-castellano-subtitulos).
+- **EstudioCases**, su reparto y su equipo técnico, doblaje al castellano para GameCube. Gracias por el trabajo de doblaje y por permitir compartir la adaptación para PS Vita. [Página oficial del doblaje](https://www.estudiocases.com/post/resident-evil-4-gamecube-wii-doblaje-castellano-subtitulos).
 
 [Informe de la transición tras la intro](docs/informe-cierre.md).

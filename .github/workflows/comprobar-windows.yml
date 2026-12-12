@@ -1,0 +1,49 @@
+name: Comprobar inicio en Windows
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inicio:
+    name: Windows ${{ matrix.arquitectura }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: windows-2025
+            arquitectura: x64
+            sdk: x64
+          - runner: windows-2025
+            arquitectura: x86
+            sdk: x64
+          - runner: windows-11-arm
+            arquitectura: arm64
+            sdk: arm64
+
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.405
+          architecture: ${{ matrix.sdk }}
+      - name: Compilar el portable
+        shell: pwsh
+        run: .\compilar.ps1 -Arquitectura ${{ matrix.arquitectura }}
+      - name: Abrir y cerrar la ventana del ejecutable publicado
+        shell: pwsh
+        run: |
+          $exe = Join-Path $PWD 'artifacts\portable\RE4-Vita-Doblaje.exe'
+          $app = Start-Process -FilePath $exe -ArgumentList '--comprobar-inicio' -WindowStyle Hidden -PassThru
+          if (!$app.WaitForExit(35000)) {
+            $app.Kill()
+            throw 'La ventana del instalador no inició y cerró a tiempo.'
+          }
+          if ($app.ExitCode -ne 0) {
+            throw "El instalador terminó con código $($app.ExitCode)."
+          }
+          Write-Output "Inicio y cierre correctos en $env:RUNNER_OS ($env:RUNNER_ARCH)."
