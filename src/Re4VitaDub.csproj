@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>RE4-Vita-Doblaje</AssemblyName>
+    <RootNamespace>Re4VitaDub</RootNamespace>
+    <Version>0.1.0</Version>
+    <Product>Doblaje de RE4 para PS Vita</Product>
+    <Description>Instalador portable para el doblaje de la campaña de RE4 en PS Vita</Description>
+  </PropertyGroup>
+</Project>
