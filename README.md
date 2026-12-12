@@ -35,6 +35,6 @@ Instala el SDK de .NET 10 en Windows y ejecuta `powershell -ExecutionPolicy Bypa
 
 - **Capcom**, juego original.
 - **Catchuru Preto**, port de PS Vita. [Repositorio activo del autor](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT).
-- **EstudioCases**, su reparto y su equipo técnico, doblaje al castellano para GameCube. Gracias por el trabajo de doblaje y por permitir compartir la adaptación para PS Vita. [Página oficial del doblaje](https://www.estudiocases.com/post/resident-evil-4-gamecube-wii-doblaje-castellano-subtitulos).
+- **EstudioCases**, su reparto y su equipo técnico, doblaje al castellano para GameCube. Gracias por el trabajo de doblaje. [Página oficial del doblaje](https://www.estudiocases.com/post/resident-evil-4-gamecube-wii-doblaje-castellano-subtitulos).
 
 [Informe de la transición tras la intro](docs/informe-cierre.md).
