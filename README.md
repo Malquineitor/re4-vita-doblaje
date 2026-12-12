@@ -1,4 +1,4 @@
-# Doblaje en castellano de RE4 para PS Vita
+# Doblaje en español de Resident Evil 4 para PS Vita
 
 Herramienta portable de Windows para aplicar el doblaje de la campaña principal al port de **Catchuru Preto, versión 1.0.2** (`RE4GC0001`). Incluye los diálogos de juego, las llamadas de radio, las cinemáticas en tiempo real y cinco cinemáticas en video del paquete local. *Separate Ways* requiere su propio doblaje.
 
