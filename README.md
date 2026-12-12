@@ -4,7 +4,12 @@ Herramienta portable de Windows para aplicar el doblaje de la campaña principal
 
 ## Descarga
 
-[Descargar el instalador portable y el ZIP de voces](https://github.com/Malquineitor/re4-vita-doblaje/releases/latest). Necesitas tener el port 1.0.2 instalado y conseguir el paquete compatible `RE4-Vita-Doblaje.zip`. Elige el portable x64, x86 o ARM64 según el tipo de sistema de Windows. El paquete de voces sirve para las tres variantes.
+**[Abrir todas las descargas de la última versión en GitHub](https://github.com/Malquineitor/re4-vita-doblaje/releases/latest)**
+
+Con el port 1.0.2 ya instalado en la Vita, descarga **dos archivos** de esa página.
+
+1. **Voces y cinemáticas** (`RE4-Vita-Doblaje.zip`, 274 MB en GitHub). Deja el ZIP comprimido.
+2. **Un instalador portable para Windows** (41–45 MB). Elige x64 para la mayoría de los PC, x86 para Windows de 32 bits o ARM64 para Windows en ARM.
 
 ## Instalación
 
